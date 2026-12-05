@@ -9,7 +9,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const TAGLINE =
   "Nightshift counts every x402 agent payment on-chain, and corrects the count in public.";
 
-// 13 words, 87 characters: under the 15-word limit and inside the gate's
+// 13 words, 86 characters: under the 15-word limit and inside the gate's
 // 1-100 character window. Written with no trailing newline, so entry.txt
 // holds exactly the tagline, byte for byte.
 mkdirSync("/output", { recursive: true });
